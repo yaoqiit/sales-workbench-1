@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "react-hooks", "typescript", "oxc"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "off"
+  },
+  "rules": {
+    "react/react-in-jsx-scope": "off",
+    "eqeqeq": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "react/set-state-in-effect": "off"
+  },
+  "ignorePatterns": ["dist/**", "node_modules/**", "data/**", "coverage/**", ".tools/**"]
+}

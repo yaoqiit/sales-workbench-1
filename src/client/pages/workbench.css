@@ -1,0 +1,314 @@
+.workbench-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.workbench-alert {
+  margin-bottom: var(--space-lg);
+}
+
+.workbench-section {
+  margin-bottom: var(--space-xl);
+}
+
+.workbench-section-header,
+.workbench-overview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.workbench-overview-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.workbench-overview-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.workbench-month-input {
+  width: 168px;
+}
+
+.workbench-stats-link {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}
+
+.workbench-section-title {
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  line-height: var(--line-height-heading);
+}
+
+.workbench-section-extra {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.workbench-reminder-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.workbench-card {
+  min-width: 0;
+}
+
+.workbench-card--wide {
+  grid-column: 1 / -1;
+}
+
+.workbench-card-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.workbench-reminder-list,
+.workbench-pending-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.workbench-reminder-item {
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.workbench-reminder-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.workbench-reminder-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.workbench-reminder-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.workbench-reminder-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.workbench-entity-link {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  overflow-wrap: anywhere;
+}
+
+.workbench-separator {
+  color: var(--color-text-tertiary);
+}
+
+.workbench-reminder-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px var(--space-md);
+  margin-top: var(--space-xs);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.workbench-reminder-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.workbench-reminder-amount {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.workbench-pending-total {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.workbench-pending-total strong {
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+}
+
+.workbench-pending-list {
+  max-height: 260px;
+}
+
+.workbench-pending-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border-secondary);
+}
+
+.workbench-pending-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.workbench-pending-main {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+.workbench-pending-desc {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.workbench-pending-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px var(--space-md);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.workbench-pending-side {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-shrink: 0;
+}
+
+.workbench-pending-side strong {
+  white-space: nowrap;
+}
+
+.workbench-overview-card .ant-card-body {
+  padding-top: var(--space-lg);
+}
+
+.workbench-overview-card .workbench-overview-header {
+  margin-bottom: var(--space-lg);
+}
+
+.workbench-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.workbench-metric-item {
+  min-width: 0;
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--color-border-secondary);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-subtle);
+}
+
+.workbench-metric-label {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.workbench-metric-value {
+  margin-top: 6px;
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-heading);
+  overflow-wrap: anywhere;
+}
+
+.workbench-metric-value--negative {
+  color: var(--color-error);
+}
+
+.workbench-metric-hint {
+  margin-top: 6px;
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+  line-height: 1.5;
+}
+
+.workbench-footnote {
+  margin: var(--space-lg) 0 0;
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+  line-height: 1.7;
+}
+
+@media (max-width: 1023px) {
+  .workbench-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .workbench-reminder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workbench-pending-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .workbench-pending-side {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .workbench-quick-actions {
+    width: 100%;
+  }
+
+  .workbench-quick-actions .ant-btn {
+    flex: 1 1 calc(50% - var(--space-sm));
+  }
+}
+
+@media (max-width: 479px) {
+  .workbench-metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workbench-reminder-main {
+    gap: var(--space-sm);
+  }
+}
